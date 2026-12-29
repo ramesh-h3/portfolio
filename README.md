@@ -1,35 +1,49 @@
+# Ramesh H — Portfolio
 
-# Ramesh — Developer Portfolio
+A responsive portfolio website built with HTML, CSS and vanilla JavaScript. No build tools, API keys or external libraries are required.
 
-A responsive personal developer portfolio built using HTML, CSS and JavaScript.
+## Prepare before publishing
 
-## Features
+1. Copy your existing résumé PDF to `assets/documents/resume.pdf`. The Download résumé button uses this exact path.
+2. Copy your real ExpenseTrack dashboard screenshot (optional) to `assets/images/expensetrack.png`. Without it the site displays an illustrative dashboard graphic, not an actual screenshot.
+3. Test your email, GitHub, LinkedIn, project live-demo URLs, and source code links. These URLs come from your supplied HTML and have not been independently verified.
+4. Confirm that all listed technical skills and experience accurately reflect what you can discuss in an interview.
+5. After publishing, add the public site URL as a canonical tag and `og:url` in the HTML. Add an absolute `og:image` URL pointing to a portfolio share thumbnail if you have one.
 
-- Minimalist light design
-- Responsive navigation
-- Professional introduction and technical skills
-- Internship experience and education
-- Interactive project filtering
-- Scroll reveal animations
-- Resume download
-- Contact and professional profile links
-- Accessibility improvements
+## Project structure
 
-## Technology Stack
+```
+ramesh-portfolio/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── assets/
+│   ├── documents/
+│   │   └── resume.pdf            (add your own)
+│   └── images/
+│       ├── favicon.png
+│       └── expensetrack.png      (optional, add your own)
+└── README.md
+```
 
-- HTML5
-- CSS3
-- JavaScript
-- Git and GitHub
+## Preview
 
-## Run Locally
+Open `index.html` in a browser, or run the following command inside the portfolio directory and open http://localhost:8000:
 
-Clone the repository and open index.html in a browser, or use the VS Code Live Server extension.
+```bash
+python -m http.server 8000
+```
 
-## Live Portfolio
+## Publish using GitHub Pages
 
-Add the verified GitHub Pages URL here.
+Create a new public repository (or use the existing portfolio repository), upload the project contents at its root, commit the changes, then in the repository's Settings → Pages select **Deploy from a branch**, choose the main branch and **/(root)**, and save. Once the site is deployed, open its published URL and check the desktop/mobile layouts and links.
 
-## Author
+## Customise
 
-Ramesh
+- Edit text, projects, skills and links in `index.html`.
+- Edit colour variables at the top of `css/style.css` to change the appearance.
+- Edit `js/script.js` to customise the menu, filters, progress bar, theme toggle or animations.
+
+The site defaults to dark mode, with a persistent light/dark theme toggle. All content is available with JavaScript disabled, and animations respect the visitor's reduced-motion preference.

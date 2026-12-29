@@ -1,475 +1,267 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Portfolio of Ramesh, a Computer Science and Design Engineering graduate showcasing Python, Django, full-stack development and machine learning projects.">
-
-    <title>Ramesh | Python & Django Developer</title>
-
-    <meta name="author" content="Ramesh">
-
-    <meta name="theme-color" content="#f8fafc">
-
-    <meta property="og:title"
-        content="Ramesh | Developer Portfolio">
-
-    <meta property="og:description"
-        content="Explore my software development and AI/ML projects, technical skills and internship experience.">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ramesh H — Computer Science and Design Engineering graduate and Python, Django and AI/ML developer. Explore my projects, skills and internship experience.">
+    <meta name="author" content="Ramesh H">
+    <meta name="theme-color" content="#101622">
+    <meta property="og:title" content="Ramesh H | Developer Portfolio">
+    <meta property="og:description" content="Explore my Python, Django, full-stack and AI/ML projects, skills and experience.">
     <meta property="og:type" content="website">
-
-    <link rel="icon"
-        type="image/png"
-        href="./assets/images/favicon.png">
-
+    <!-- After publishing, add your canonical URL, og:url and an absolute og:image URL. -->
+    <title>Ramesh H | Software Developer Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
 
-    <a class="skip-link" href="#main-content">
-    Skip to content
-    </a>
+    <header class="site-header" id="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Ramesh H, home">
+            <span class="brand-mark" aria-hidden="true">RH</span>
+            <span>Ramesh<span class="brand-accent">.</span></span>
+        </a>
 
-<header class="header">
-    <nav class="container navbar"
-        aria-label="Main navigation">
-
-        <a href="#home" class="logo">Ramesh.</a>
-
-        <button
-            class="menu-toggle"
-            id="menu-toggle"
-            type="button"
-            aria-controls="nav-links"
-            aria-expanded="false"
-            hidden
-        >
-            Menu ☰
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links" hidden>
+            <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
 
         <ul class="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
+            <li><a href="#home" aria-current="location">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
 
-    </nav>
-</header>
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false" title="Switch theme" hidden><span aria-hidden="true">☀</span></button>
+        </nav>
+        <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    </header>
 
-<main id="main-content" tabindex="-1">
-
-    <section id="home" class="hero container">
-
-        <p class="eyebrow">
-            PYTHON & DJANGO DEVELOPER
-        </p>
-
-        <h1>Hi, I'm Ramesh.</h1>
-
-        <h2>I build practical software solutions.</h2>
-
-        <p>
-            Computer Science and Design Engineering graduate
-            with hands-on experience in Python, Django,
-            full-stack web development and machine learning.
-
-            I enjoy developing useful applications,
-            solving real-world problems and exploring
-            emerging technologies.
-        </p>
-
-        <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">
-                View Projects
-            </a>
-
-            <a href="assets/documents/resume.pdf"
-                class="btn btn-secondary"
-                download>
-                    Download Resume
-            </a>
-
-            <a href="#contact" class="btn btn-secondary">
-                Get in Touch
-            </a>
-        </div>
-
-    </section>
-
-<section id="about" class="section container">
-
-    <h2>About Me</h2>
-
-    <p>
-        I am a Computer Science and Design Engineering
-        graduate with a strong interest in software
-        development, artificial intelligence and
-        machine learning.
-    </p>
-
-    <p>
-        I enjoy building practical applications using
-        Python and Django, solving technical problems,
-        and continuously learning new technologies.
-    </p>
-
-    <p>
-        My career goal is to grow as a software engineer
-        and develop expertise in AI and machine learning.
-    </p>
-
-</section>
-
-<section id="education" class="section container">
-
-    <h2>Education</h2>
-
-    <article class="education-card">
-        <h3>Computer Science and Design Engineering</h3>
-
-        <p class="organization">
-            Tontadarya College of Engineering, Gadag
-        </p>
-        <p>
-            CGPA: 8.6/10
-        </p>
-        <p>
-            Bachelor of Engineering (B.E.), 2022 - 2026
-        </p>
-    </article>
-
-</section>
-
-<section id="skills" class="section container">
-
-    <h2>Technical Skills</h2>
-
-    <div class="skills-grid">
-
-        <article class="skill-card">
-            <h3>Programming</h3>
-            <ul>
-                <li>Python</li>
-                <li>Java</li>
-                <li>C and C++</li>
-            </ul>
-        </article>
-
-        <article class="skill-card">
-            <h3>Web Development</h3>
-            <ul>
-                <li>HTML5 and CSS3</li>
-                <li>JavaScript</li>
-                <li>Bootstrap</li>
-                <li>Django and Flask</li>
-            </ul>
-        </article>
-
-        <article class="skill-card">
-            <h3>Databases</h3>
-            <ul>
-                <li>SQL</li>
-                <li>MySQL</li>
-                <li>PostgreSQL</li>
-                <li>MongoDB</li>
-            </ul>
-        </article>
-
-        <article class="skill-card">
-            <h3>AI & Machine Learning</h3>
-            <ul>
-                <li>NumPy</li>
-                <li>Pandas</li>
-                <li>Matplotlib</li>
-                <li>Scikit-learn</li>
-            </ul>
-        </article>
-
-        <article class="skill-card">
-            <h3>Developer Tools</h3>
-            <ul>
-                <li>Git and GitHub</li>
-                <li>VS Code</li>
-                <li>MySQL Workbench</li>
-                <li>Render and Neon</li>
-            </ul>
-        </article>
-
-    </div>
-
-</section>
-
-<section id="experience" class="section container">
-
-    <h2>Experience</h2>
-
-    <article class="experience-card">
-
-    <div class="experience-heading">
-
-        <div>
-            <h3>AI/ML Intern</h3>
-
-            <p class="organization">
-                HAEGL Technologies Pvt Ltd
-            </p>
-        </div>
-
-        <span class="duration">4 months</span>
-
-    </div>
-
-    <ul>
-        <li>
-            Developed an e-commerce web application
-            using Python and Django.
-        </li>
-
-        <li>
-            Implemented authentication, product listings
-            and shopping cart management.
-        </li>
-
-        <li>
-            Built an AI-based resume analyser to compare
-            resumes with job descriptions.
-        </li>
-    </ul>
-
-    </article>
-
-</section>
-
-<section id="projects" class="section container">
-
-    <h2>Featured Projects</h2>
-
-    <div class="project-filters" id="project-filters" hidden>
-
-    <button type="button"
-            data-filter="all"
-            class="filter-btn active"
-            aria-pressed="true">
-        All Projects
-    </button>
-
-    <button type="button"
-            data-filter="web"
-            class="filter-btn"
-            aria-pressed="false">
-        Web Development
-    </button>
-
-    <button type="button"
-            data-filter="ai"
-            class="filter-btn"
-            aria-pressed="false">
-        AI / ML
-    </button>
-
-    </div>
-
-    <p id="filter-status" role="status" hidden></p>
-
-    <div class="projects-grid">
-
-        <article class="project-card featured-project"
-        data-category="web">
-        <img
-            src="assets/images/expensetrack.png"
-            alt="ExpenseTrack dashboard showing financial summaries and charts"
-            loading="lazy"
-        >
-            <h3>ExpenseTrack</h3>
-
-            <p>
-                Full-stack expense management system with
-                financial dashboards, income and expense
-                tracking, budgeting, automated testing
-                and CSV reports.
-            </p>
-
-            <ul class="project-tech">
-                <li>Python</li>
-                <li>Django</li>
-                <li>MySQL</li>
-                <li>PostgreSQL</li>
-                <li>Bootstrap</li>
-                <li>Chart.js</li>
-            </ul>
-            <div class="project-links">
-
-                <a href="https://expensetrack-qj3f.onrender.com"
-                class="btn btn-primary"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Live Demo
-                </a>
-
-                <a href="https://github.com/ramesh-h3/expense-management-system"
-                class="btn btn-secondary"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Source Code
-                </a>
-
+    <main id="main-content" tabindex="-1">
+        <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container hero-layout">
+            <div class="hero-content">
+            <div class="availability"><span class="status-dot" aria-hidden="true"></span> Open to entry-level opportunities</div>
+            <h1 id="hero-title">Hi, I'm <span class="gradient-text">Ramesh H.</span></h1>
+            <p class="hero-role">Python &amp; Django Developer<span class="role-divider" aria-hidden="true"> / </span><span class="role-secondary">AI/ML Enthusiast</span></p>
+            <p class="hero-description">I build practical software applications, from full-stack web systems to machine learning projects. I'm a Computer Science and Design Engineering graduate with a passion for solving real-world problems through technology.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="button primary">Explore my projects <span aria-hidden="true">→</span></a>
+                <a href="assets/documents/resume.pdf" class="button secondary" download="Ramesh_H_Resume.pdf">Download résumé <span aria-hidden="true">↓</span></a>
             </div>
-        </article>
-
-        <article class="project-card" data-category="ai">
-            <h3>Fake News Detection</h3>
-
-            <p>
-                A machine learning project designed to
-                classify news articles as real or fake.
-            </p>
-
-            <ul class="project-tech">
-                <li>Python</li>
-                <li>Machine Learning</li>
-                <li>NLP</li>
-            </ul>
-            <div class="project-links">
-
-                <a href="https://fake-news-detection-ramesh.streamlit.app/"
-                class="btn btn-primary"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Live Demo
-                </a>
-
-                <a href="https://github.com/ramesh-h3/fake-news-detector"
-                class="btn btn-secondary"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Source Code
-                </a>
-
+            <div class="social-links" aria-label="Professional links">
+                <a href="https://github.com/ramesh-h3" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                <a href="https://www.linkedin.com/in/rameshh3/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
             </div>
-        </article>
+            </div>
 
-        <article class="project-card" data-category="ai">
-            <h3>AI Based Resume Analyser</h3>
+            <aside class="profile-card" aria-label="At a glance">
+            <div class="profile-top">
+                <div class="avatar" aria-hidden="true">RH</div>
+                <div><h2>Ramesh H</h2><p>Software Developer</p><p class="location">Based in India</p></div>
+            </div>
+            <div class="profile-divider"></div>
+            <h3>Core stack</h3>
+            <div class="stack-list">
+                <span>Python</span><span>Django</span><span>JavaScript</span><span>SQL</span><span>Machine Learning</span>
+            </div>
+            <div class="profile-divider"></div>
+            <div class="facts">
+                <div><strong>5</strong><span>Projects</span></div>
+                <div><strong>4 mo.</strong><span>Internship</span></div>
+                <div><strong>8.6</strong><span>CGPA / 10</span></div>
+            </div>
+            </aside>
+        </div>
+        </section>
 
-            <p>
-                An AI-based application that analyses
-                resumes and compares them with job
-                descriptions.
-            </p>
+        <section id="about" class="section container" aria-labelledby="about-title">
+        <div class="section-heading reveal">
+            <p class="eyebrow">About me</p>
+            <h2 id="about-title">Curiosity meets code.</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text reveal">
+            <p>I'm a Computer Science and Design Engineering graduate with a strong interest in software development, artificial intelligence and machine learning.</p>
+            <p>During my internship, I worked on a Django e-commerce application and an AI-based résumé analyser. These experiences strengthened my understanding of building applications and solving practical technical challenges.</p>
+            <p>My goal is to grow as a software engineer while developing deeper expertise in AI and machine learning.</p>
+            <a class="inline-link" href="#contact">Let's connect <span aria-hidden="true">→</span></a>
+            </div>
+            <article class="info-card education-card reveal" id="education">
+            <span class="education-icon" aria-hidden="true">ED</span>
+            <div>
+                <p class="eyebrow">Education</p>
+                <h3>B.E. in Computer Science &amp; Design Engineering</h3>
+                <p>Tontadarya College of Engineering, Gadag</p>
+                <div class="education-details"><span>2022–2026</span><span>CGPA: 8.6 / 10</span></div>
+            </div>
+            </article>
+        </div>
+        </section>
 
-            <ul class="project-tech">
-                <li>Python</li>
-                <li>AI</li>
-                <li>Machine Learning</li>
-            </ul>
-        </article>
+        <section id="projects" class="section section-alt" aria-labelledby="projects-title">
+        <div class="container">
+            <div class="section-heading reveal">
+            <p class="eyebrow">My work</p>
+            <h2 id="projects-title">Featured projects</h2>
+            <p>Applications I've built to put software engineering and machine learning concepts into practice.</p>
+            </div>
+            <div class="project-toolbar">
+            <div class="project-filters" id="project-filters" aria-label="Filter projects" hidden>
+                <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">All projects</button>
+                <button type="button" class="filter-button" data-filter="web" aria-pressed="false">Web development</button>
+                <button type="button" class="filter-button" data-filter="ai" aria-pressed="false">AI / ML</button>
+            </div>
+            <p id="filter-status" class="filter-status" role="status"></p>
+            </div>
 
-        <article class="project-card" data-category="web">
-            <h3>E-commerce Website</h3>
+            <div class="projects-grid" id="projects-grid">
+            <article class="project-card featured reveal" data-category="web">
+                <div class="project-visual expense-visual">
+                <div class="visual-fallback">
+                    <div class="preview-window" aria-hidden="true">
+                    <div class="preview-header"><span>ExpenseTrack</span><span>Dashboard</span></div>
+                    <div class="preview-tiles"><div><span>Income</span><i></i></div><div><span>Expenses</span><i></i></div><div><span>Budget</span><i></i></div></div>
+                    <div class="preview-chart"><span>Financial overview</span><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                    </div>
+                    <p class="preview-caption">Illustrative dashboard preview</p>
+                </div>
+                <img class="project-screenshot" data-src="assets/images/expensetrack.png" alt="Actual ExpenseTrack financial dashboard" loading="lazy" hidden>
+                </div>
+                <div class="project-content">
+                <p class="project-type">Full-stack web application</p>
+                <h3>ExpenseTrack</h3>
+                <p>A full-stack expense management system with income and expense tracking, budgeting, financial dashboards, CSV reports and automated testing.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>Django</li><li>MySQL</li><li>PostgreSQL</li><li>Bootstrap</li><li>Chart.js</li></ul>
+                <div class="project-actions">
+                    <a class="button primary small" href="https://expensetrack-qj3f.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                    <a class="button secondary small" href="https://github.com/ramesh-h3/expense-management-system" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
+                </div>
+                </div>
+            </article>
 
-            <p>
-                An e-commerce application featuring user
-                authentication, product listings and
-                shopping cart management.
-            </p>
+            <article class="project-card reveal" data-category="ai">
+                <div class="project-content">
+                <div class="project-symbol teal" aria-hidden="true">NLP</div>
+                <p class="project-type">Machine learning · NLP</p>
+                <h3>Fake News Detection</h3>
+                <p>A machine learning project that classifies news articles as real or fake using natural language processing.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>Machine Learning</li><li>NLP</li></ul>
+                <div class="project-actions">
+                    <a class="button primary small" href="https://fake-news-detection-ramesh.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                    <a class="button secondary small" href="https://github.com/ramesh-h3/fake-news-detector" target="_blank" rel="noopener noreferrer">Source code <span aria-hidden="true">↗</span></a>
+                </div>
+                </div>
+            </article>
 
-            <ul class="project-tech">
-                <li>Python</li>
-                <li>Django</li>
-                <li>HTML</li>
-                <li>CSS</li>
-            </ul>
-        </article>
+            <article class="project-card reveal" data-category="ai">
+                <div class="project-content">
+                <div class="project-symbol purple" aria-hidden="true">AI</div>
+                <p class="project-type">Internship · AI application</p>
+                <h3>AI-Based Résumé Analyser</h3>
+                <p>An AI-based application that analyses résumés and compares them against job descriptions to identify relevant matches.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>AI</li><li>Machine Learning</li></ul>
+                </div>
+            </article>
 
-        <article class="project-card" data-category="ai">
-            <h3>House Price Prediction</h3>
+            <article class="project-card reveal" data-category="web">
+                <div class="project-content">
+                <div class="project-symbol blue" aria-hidden="true">&lt;/&gt;</div>
+                <p class="project-type">Internship · Web development</p>
+                <h3>E-commerce Website</h3>
+                <p>A Django e-commerce application featuring user authentication, product listings and shopping cart management.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>Django</li><li>HTML</li><li>CSS</li></ul>
+                </div>
+            </article>
 
-            <p>
-                A machine learning project that predicts
-                house prices based on property features.
-            </p>
+            <article class="project-card reveal" data-category="ai">
+                <div class="project-content">
+                <div class="project-symbol orange" aria-hidden="true">ML</div>
+                <p class="project-type">Machine learning · Prediction</p>
+                <h3>House Price Prediction</h3>
+                <p>A machine learning project designed to predict house prices based on property features.</p>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>Machine Learning</li></ul>
+                </div>
+            </article>
+            </div>
+            <a class="inline-link github-link" href="https://github.com/ramesh-h3" target="_blank" rel="noopener noreferrer">Explore more on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        </section>
 
-            <ul class="project-tech">
-                <li>Python</li>
-                <li>Machine Learning</li>
-            </ul>
-        </article>
+        <section id="skills" class="section container" aria-labelledby="skills-title">
+        <div class="section-heading reveal">
+            <p class="eyebrow">Technical skills</p>
+            <h2 id="skills-title">My technology stack</h2>
+            <p>Languages, frameworks and tools I've worked with through projects, coursework and self-learning.</p>
+        </div>
+        <div class="skills-grid">
+            <article class="skill-card reveal"><h3>Programming</h3><ul class="skill-list"><li>Python</li><li>Java</li><li>C</li><li>C++</li></ul></article>
+            <article class="skill-card reveal"><h3>Web development</h3><ul class="skill-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li><li>Django</li><li>Flask</li></ul></article>
+            <article class="skill-card reveal"><h3>Databases</h3><ul class="skill-list"><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li></ul></article>
+            <article class="skill-card reveal"><h3>AI &amp; machine learning</h3><ul class="skill-list"><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Scikit-learn</li></ul></article>
+            <article class="skill-card reveal"><h3>Developer tools &amp; deployment</h3><ul class="skill-list"><li>Git</li><li>GitHub</li><li>VS Code</li><li>MySQL Workbench</li><li>Render</li><li>Neon</li></ul></article>
+        </div>
+        </section>
 
-    </div>
+        <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+        <div class="container">
+            <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2 id="experience-title">Industry experience</h2>
+            </div>
+            <div class="timeline reveal">
+            <article class="experience-card">
+                <div class="experience-top">
+                <div><p class="project-type">Internship</p><h3>AI/ML Intern</h3><p class="company">HAEGL Technologies Pvt Ltd</p></div>
+                <span class="duration">4 months</span>
+                </div>
+                <ul class="experience-list">
+                <li>Developed an e-commerce web application using Python and Django.</li>
+                <li>Implemented user authentication, product listings and shopping cart management.</li>
+                <li>Built an AI-based résumé analyser to compare résumés with job descriptions.</li>
+                </ul>
+                <ul class="tags" aria-label="Technologies"><li>Python</li><li>Django</li><li>HTML</li><li>CSS</li><li>AI/ML</li></ul>
+            </article>
+            </div>
+        </div>
+        </section>
 
-</section>
+        <section id="contact" class="section container" aria-labelledby="contact-title">
+        <div class="contact-panel reveal">
+            <div>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-title">Let's build something useful.</h2>
+            <p>I'm open to entry-level software engineering, Python development and AI/ML opportunities. Feel free to reach out about roles, projects or collaborations.</p>
+            <div class="contact-actions">
+                <a class="button primary" href="mailto:rameshhiragannavar3@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+                <a class="button secondary" href="https://www.linkedin.com/in/rameshh3/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            </div>
+            </div>
+            <div class="contact-details">
+            <p>Email</p>
+            <a class="email-address" href="mailto:rameshhiragannavar3@gmail.com">rameshhiragannavar3@gmail.com</a>
+            <button class="copy-button" id="copy-email" type="button" data-email="rameshhiragannavar3@gmail.com" hidden>Copy email address</button>
+            <p id="copy-status" role="status" class="copy-status"></p>
+            <p>GitHub</p>
+            <a href="https://github.com/ramesh-h3" target="_blank" rel="noopener noreferrer">github.com/ramesh-h3 <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+        </section>
+    </main>
 
-<section id="contact" class="section container">
-
-    <h2>Let's Connect</h2>
-
-    <p>
-        I am open to entry-level software development,
-        Python developer and AI/ML opportunities.
-    </p>
-
-    <p>
-        Let's connect and discuss exciting opportunities
-        to build useful technology.
-    </p>
-
-    <div class="contact-links">
-
-        <a href="mailto:ramesh@gmail.com"
-        class="btn btn-primary">
-            Email Me
-        </a>
-
-        <a href="https://www.linkedin.com/in/rameshh3/"
-        class="btn btn-secondary"
-        target="_blank"
-        rel="noopener noreferrer">
-            LinkedIn
-        </a>
-
-        <a href="https://github.com/ramesh-h3"
-        class="btn btn-secondary"
-        target="_blank"
-        rel="noopener noreferrer">
-            GitHub
-        </a>
-
-    </div>
-
-</section>
-
-</main>
-
-<footer class="footer container">
-
-    <p>
-    &copy; <span id="year">2026</span> Ramesh.
-    All rights reserved.
-    </p>
-
-    <p>Built with HTML, CSS and JavaScript.</p>
-
-</footer>
-
-<button
-    type="button"
-    id="back-to-top"
-    class="back-to-top"
-    aria-label="Back to top"
-    hidden
->
-    ↑
-</button>
-
-    <script src="js/script.js" defer></script>
+    <footer class="footer">
+        <div class="container footer-inner">
+        <p>&copy; <span id="year">2026</span> Ramesh H. All rights reserved.</p>
+        <p>Built with HTML, CSS &amp; JavaScript.</p>
+        </div>
+    </footer>
+    <button type="button" id="back-to-top" class="back-to-top icon-button" aria-label="Back to top" title="Back to top" hidden>↑</button>
 </body>
 </html>
